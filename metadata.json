@@ -1,0 +1,6 @@
+{
+  "name": "Han Hee-kyung AI Education Portfolio",
+  "description": "Professional landing page and interactive curriculum planner for AI Education Expert Han Hee-kyung.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
